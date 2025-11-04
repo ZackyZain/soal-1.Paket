@@ -1,1 +1,2 @@
-# soal-1.Paket
+fungsi program ini untuk menentukan data yang dimasukkan user apakah termasuk type A atau B cara kerja program ini adalah dengan cara data yang dimasukkan user dibagi dua sampai tidak bisa di bagi jika data tersebut masih ada sisa maka dia di kategorikan type B dan sebaliknya
+<img width="1442" height="951" alt="Screenshot 2025-11-04 144628" src="https://github.com/user-attachments/assets/fa58e82a-9e32-4907-b970-75099ca8fb5e" />
